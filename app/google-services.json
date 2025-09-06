@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1045310101586",
+    "project_id": "myquotes1-5ece8",
+    "storage_bucket": "myquotes1-5ece8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1045310101586:android:1cb2c777985d6b06d4278b",
+        "android_client_info": {
+          "package_name": "com.example.myquotes"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCYrEcQysMpza59S2n5yETDrTwRYCdYgxE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
